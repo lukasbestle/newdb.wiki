@@ -1,3 +1,6 @@
+### v1.2
+* Merge changes from upstream v1.4.0
+
 ### v1.1
 * Merge changes from upstream v1.3.0
 
