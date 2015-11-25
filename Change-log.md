@@ -1,3 +1,7 @@
+## v1.3
+* Merge changes from upstream v1.5.0:
+	* Flush data to disk whenever datafile is compacted to ensure no data loss possible in case of a server crash.
+
 #### v1.2.2
 * Includes a build of the browser version based on the changes from the last version
 
