@@ -1,4 +1,8 @@
-## v1.3
+#### v1.3.1
+* Merge changes from upstream v1.5.1:
+	* Throw and use Error objects as errors instead of plain Javascript strings or objects, to provide more information to consumers (in particular `err.stack`).
+
+### v1.3
 * Merge changes from upstream v1.5.0:
 	* Flush data to disk whenever datafile is compacted to ensure no data loss possible in case of a server crash.
 
