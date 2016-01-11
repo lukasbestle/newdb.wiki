@@ -1,3 +1,7 @@
+### v1.4
+* Merge changes from upstream v1.6.0:
+	* Lots of housekeeping!
+
 #### v1.3.1
 * Merge changes from upstream v1.5.1:
 	* Throw and use Error objects as errors instead of plain Javascript strings or objects, to provide more information to consumers (in particular `err.stack`).
