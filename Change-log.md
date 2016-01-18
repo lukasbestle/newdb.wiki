@@ -1,3 +1,9 @@
+#### v1.4.1
+* Merge changes from upstream v1.6.1 and v1.6.2:
+	* Support for custom string comparison functions, for international datastores (JavaScript's built-in function does not play nice with accented letters in particular).
+	* Can perform a direct array match on array fields.
+	* Datastores fires an `compaction.done` event whenever a compaction operation finishes.
+
 ### v1.4
 * Merge changes from upstream v1.6.0:
 	* Lots of housekeeping!
