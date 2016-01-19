@@ -1,3 +1,7 @@
+### v1.5
+* Merge changes from upstream v1.7.0 and v1.7.1:
+	* Support for TTL indexes able to expire and remove documents after a given period of time
+
 #### v1.4.1
 * Merge changes from upstream v1.6.1 and v1.6.2:
 	* Support for custom string comparison functions, for international datastores (JavaScript's built-in function does not play nice with accented letters in particular).
