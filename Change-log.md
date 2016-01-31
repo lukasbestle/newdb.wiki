@@ -1,3 +1,7 @@
+#### v1.5.1
+* Merge changes from upstream v1.7.2:
+	* Support for `$slice` operator in cunjunction with `$push` and `$each`
+
 ### v1.5
 * Merge changes from upstream v1.7.0 and v1.7.1:
 	* Support for TTL indexes able to expire and remove documents after a given period of time
